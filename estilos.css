@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 20px;
+}
+
+.nav-logo {
+    background-color: #cc0000;
+    padding: 6px 12px;
+   
+}
+
+.nav-espn {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #cc0000;
+}
+
+.nav-resultados {
+    margin-left: auto;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+}
+
+#suscripcion {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #eee;
+}
+
+.foto_principal {
+    width: 75%;
+    height: auto;
+    border-bottom: 4px solid #e74c3c;
+    margin: 20px 0;
+}
+
+.btn-enviar {
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
